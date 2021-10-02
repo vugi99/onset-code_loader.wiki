@@ -15,7 +15,8 @@ if im then
    if im["CodeLoaderNeed<PUT AN Import_identifier HERE>"] then
         CallEvent("CodeLoaderLoad", <SAME Import_identifier HERE>, p_name, code_to_load)
    end
-end```
+end
+```
 
 
 ### Full example
@@ -41,4 +42,5 @@ AddEvent("OnPackageStart", function()
             end
         end
     end
-end)```
+end)
+```
